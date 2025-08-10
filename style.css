@@ -1,0 +1,53 @@
+body{
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f1f5f9;
+  font-family: 'Segoe UI',  sans-serif;
+}
+.game-container{
+  background-color: #fff;
+  padding: 0 30px;
+  padding-bottom: 30px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+  border-radius: 5px;
+  max-width: 300px;
+  width: 100%;
+  text-align: center;
+  margin: auto;
+}
+h2{
+  color: #18316a;
+}
+.time-score{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+.info{
+  font-weight: bold;
+  font-size: 15px;
+  color: #122c82;
+}
+span{
+  font-weight: 400;
+  color: #18316a;
+}
+.letter-box{
+  font-size: 5rem;
+  margin: 10px 0;
+  color: #1e40af;
+}
+.btn{
+  padding: 8px 25px;
+  font-size: 1rem;
+  margin-top: 10px;
+  border: none;
+  background: #163086;
+  color: #f1f5f9;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+}
